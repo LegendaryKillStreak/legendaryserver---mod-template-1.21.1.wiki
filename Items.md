@@ -1,9 +1,9 @@
 # SealedSMP Exclusive Items added with this Mod
 ## Season 1 - Light in the Dark
-### **Food** -
+### - **Food** -
 ***
 
-### **Utility** -
+### - **Utility** -
 ***
 
 There are Several Utility Items added in Season One
@@ -17,11 +17,11 @@ Dark Core is a Expensive Ingredient Item for Several Tools, a Light Core Block, 
 * ### 
 * ### 
 * ### 
-### **Weapons** -
+### - **Weapons** -
 ***
 
-### **Ores** -
+### - **Ores** -
 ***
 
-### **Misc** -
+### - **Misc** -
 ***
