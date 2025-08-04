@@ -1,4 +1,4 @@
-# Welcome to the legendaryserver---mod-template-1.21.1 wiki!
+# Welcome to the Official SealedSMP wiki!
 ## About
 ### Description
 This Wiki should serve Several Purposes, including, but not limited to: 
