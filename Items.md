@@ -12,7 +12,9 @@ Light Core is a Expensive Ingredient Item for Several Tools, a Light Core Block,
 * ### Dark Core
 Dark Core is a Expensive Ingredient Item for Several Tools, a Light Core Block, the Dark Core, Armor or Weapons. Developed by the first lost civilisations best scientists, the "Lost Brothers". The Lost Brothers were Trying to get the Upper hand, in the Otherwise Lost Battle, against the Ender Dragons, Trying to Fight for their Survival. Ultimately, Dark Cores Manipulated them into pure hatred and corrupted their thought, which Led to anyone that was near dark cores for too long, loosing their mind and attacking everyone senselessly.
 * ### Soul Core
-* ### 
+Soul Cores have been Made By the first lost civilisation to entrap souls inside of a transportable container. they are used as ingredient for many things. you may hear the souls screech some times
+* ### Coins
+coins of any size have been made in the Seal Epoch, as a way to trade easier. inflation changed the value drastically over time, from 5 diamonds per coin, to 250 coins being worth 1 diamond. Mad stuff
 * ### 
 * ### 
 * ### 
