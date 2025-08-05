@@ -1,10 +1,10 @@
 # **Total Number of Individual Players, that have Visited the SealedSMP: _15_**
 ## Navigator
 * [LegendaryKillStreak](https://github.com/LegendaryKillStreak/legendaryserver---mod-template-1.21.1/wiki/Notable-Players#legendarykillstreak)
-* 
-* 
-* 
-* 
+* [TabOfLSD](https://github.com/LegendaryKillStreak/legendaryserver---mod-template-1.21.1/wiki/Notable-Players#taboflsd)
+* [Darkus](https://github.com/LegendaryKillStreak/legendaryserver---mod-template-1.21.1/wiki/Notable-Players#darkus-and-snes-undersnail)
+* [Snes Undersnail](https://github.com/LegendaryKillStreak/legendaryserver---mod-template-1.21.1/wiki/Notable-Players#darkus-and-snes-undersnail)
+* [Kit_Nightingale](https://github.com/LegendaryKillStreak/legendaryserver---mod-template-1.21.1/wiki/Notable-Players#kit_nightingale)
 ***
 
 # LegendaryKillStreak
