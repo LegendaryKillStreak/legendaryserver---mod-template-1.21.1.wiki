@@ -1,5 +1,10 @@
 # **Total Number of Individual Players, that have Visited the SealedSMP: _15_**
-
+## Navigator
+* LegendryKillStreak[LegendaryKillStreak](https://github.com/LegendaryKillStreak/legendaryserver---mod-template-1.21.1/wiki/Notable-Players/_legendarykillstreak)
+* 
+* 
+* 
+* 
 ***
 
 # LegendaryKillStreak
