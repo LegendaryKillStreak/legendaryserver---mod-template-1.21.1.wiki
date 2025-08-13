@@ -2,7 +2,7 @@
 ## Season 1 - Light in the Dark
 ### - **Food** -
 ***
-
+***
 ### - **Utility** -
 ***
 
@@ -19,11 +19,19 @@ coins of any size have been made in the Seal Epoch, as a way to trade easier. in
 * ### 
 * ### 
 * ### 
+***
 ### - **Weapons** -
 ***
-
+* ### Light Sword
+The Light Sword, is a Sword Forged from Light Cores and was first used During the Demise of the Ancient End Civilisation
+A Hit marks a Enemy, even Trough walls. It irritates and Hurts
+* ### Sword of Darkness
+The Sword of Darkness, is a Sword Developed to cause Chaos and Mayhem. The Lost Brothers used this to Beat THE Dragon of the Beginning
+The Darkness Sword Demotivates the Enemy, Makes them Loose their vision for a short time, and Hurts like Hell
+***
 ### - **Ores** -
 ***
-
+***
 ### - **Misc** -
+***
 ***
